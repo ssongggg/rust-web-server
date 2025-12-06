@@ -1,0 +1,29 @@
+# Rust代码格式化配置
+
+# 每行最大宽度
+max_width = 100
+
+# 使用制表符还是空格
+hard_tabs = false
+
+# 制表符宽度
+tab_spaces = 4
+
+# 换行风格
+newline_style = "Auto"
+
+# 使用字段初始化简写
+use_field_init_shorthand = true
+
+# 格式化字符串
+format_strings = true
+
+# 格式化宏
+format_macro_matchers = true
+
+# 链式调用缩进
+chain_width = 60
+
+# 单行 if-else
+single_line_if_else_max_width = 50
+

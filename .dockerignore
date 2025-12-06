@@ -1,0 +1,28 @@
+# 构建输出
+target/
+*.exe
+*.pdb
+
+# IDE和编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# 文档
+*.md
+docs/
+
+# 测试脚本
+examples/
+
+# 其他
+.env
+.env.local
+*.log
+Makefile
+
