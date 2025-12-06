@@ -1,11 +1,11 @@
 // 数据模型模块
 // 展示Rust的结构体、枚举、trait等核心概念
 
-use serde::{Deserialize, Serialize};
 use chrono::{DateTime, Utc};
+use serde::{Deserialize, Serialize};
 use uuid::Uuid;
 
-// 用户结构体
+// 用户结构体xxx
 // #[derive(...)]是派生宏，自动实现trait
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct User {
@@ -13,7 +13,7 @@ pub struct User {
     pub id: String,
     pub name: String,
     pub email: String,
-    pub age: u32,  // u32是无符号32位整数
+    pub age: u32, // u32是无符号32位整数
     pub role: UserRole,
     pub created_at: DateTime<Utc>,
     // Option<T>表示可选值，类似其他语言的nullable
@@ -71,7 +71,7 @@ impl<T> ApiResponse<T> {
         }
     }
 
-    pub fn error(message: impl Into<String>) -> Self 
+    pub fn error(message: impl Into<String>) -> Self
     where
         T: Default,
     {
@@ -150,7 +150,7 @@ mod tests {
             25,
             UserRole::User,
         );
-        
+
         assert_eq!(user.name, "张三");
         assert_eq!(user.age, 25);
         assert!(user.updated_at.is_none());
@@ -178,4 +178,3 @@ mod tests {
         assert!(user.updated_at.is_some());
     }
 }
-
