@@ -5,7 +5,7 @@ use chrono::{DateTime, Utc};
 use serde::{Deserialize, Serialize};
 use uuid::Uuid;
 
-// 用户结构体xxx
+// 用户结构体
 // #[derive(...)]是派生宏，自动实现trait
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct User {
